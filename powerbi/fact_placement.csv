@@ -1,0 +1,501 @@
+Student_ID,Placed,Placed_Label,Salary_LPA,Company
+STU1000,1,Yes,6.97,Mphasis
+STU1001,0,No,0.0,Not Placed
+STU1002,1,Yes,9.16,Wipro
+STU1003,1,Yes,11.36,TCS
+STU1004,1,Yes,11.29,Capgemini
+STU1005,1,Yes,7.8,Google
+STU1006,1,Yes,8.6,Microsoft
+STU1007,0,No,0.0,Not Placed
+STU1008,1,Yes,10.4,IBM
+STU1009,1,Yes,9.3,Wipro
+STU1010,0,No,0.0,Not Placed
+STU1011,1,Yes,9.22,IBM
+STU1012,1,Yes,8.17,Mphasis
+STU1013,0,No,0.0,Not Placed
+STU1014,1,Yes,5.48,Mphasis
+STU1015,1,Yes,7.14,Zoho
+STU1016,1,Yes,7.91,Google
+STU1017,0,No,0.0,Not Placed
+STU1018,1,Yes,9.5,Wipro
+STU1019,0,No,0.0,Not Placed
+STU1020,1,Yes,11.45,Capgemini
+STU1021,1,Yes,6.9,Cognizant
+STU1022,1,Yes,7.81,Accenture
+STU1023,1,Yes,8.96,IBM
+STU1024,0,No,0.0,Not Placed
+STU1025,1,Yes,11.18,Google
+STU1026,0,No,0.0,Not Placed
+STU1027,0,No,0.0,Not Placed
+STU1028,1,Yes,9.76,Cognizant
+STU1029,1,Yes,9.52,Cognizant
+STU1030,0,No,0.0,Not Placed
+STU1031,1,Yes,7.81,Hexaware
+STU1032,1,Yes,8.73,Mphasis
+STU1033,1,Yes,7.66,Microsoft
+STU1034,0,No,0.0,Not Placed
+STU1035,0,No,0.0,Not Placed
+STU1036,1,Yes,7.06,Capgemini
+STU1037,1,Yes,7.93,IBM
+STU1038,0,No,0.0,Not Placed
+STU1039,1,Yes,8.18,Microsoft
+STU1040,0,No,0.0,Not Placed
+STU1041,0,No,0.0,Not Placed
+STU1042,1,Yes,10.36,TCS
+STU1043,1,Yes,8.84,Cognizant
+STU1044,0,No,0.0,Not Placed
+STU1045,1,Yes,9.51,Tech Mahindra
+STU1046,1,Yes,6.14,Infosys
+STU1047,1,Yes,9.28,Microsoft
+STU1048,1,Yes,9.31,Infosys
+STU1049,0,No,0.0,Not Placed
+STU1050,0,No,0.0,Not Placed
+STU1051,1,Yes,7.2,Infosys
+STU1052,0,No,0.0,Not Placed
+STU1053,1,Yes,10.55,Mphasis
+STU1054,1,Yes,9.49,Tech Mahindra
+STU1055,1,Yes,10.6,IBM
+STU1056,0,No,0.0,Not Placed
+STU1057,1,Yes,8.81,Amazon
+STU1058,1,Yes,9.88,Infosys
+STU1059,1,Yes,6.69,Google
+STU1060,1,Yes,8.65,Mphasis
+STU1061,0,No,0.0,Not Placed
+STU1062,1,Yes,6.01,Mphasis
+STU1063,1,Yes,7.59,Amazon
+STU1064,1,Yes,10.22,Zoho
+STU1065,1,Yes,8.92,IBM
+STU1066,1,Yes,12.71,Tech Mahindra
+STU1067,0,No,0.0,Not Placed
+STU1068,1,Yes,12.01,TCS
+STU1069,1,Yes,7.47,Google
+STU1070,1,Yes,9.07,IBM
+STU1071,1,Yes,9.95,Infosys
+STU1072,1,Yes,9.27,Cognizant
+STU1073,1,Yes,9.85,IBM
+STU1074,0,No,0.0,Not Placed
+STU1075,1,Yes,7.49,Wipro
+STU1076,1,Yes,8.06,TCS
+STU1077,1,Yes,7.58,Tech Mahindra
+STU1078,1,Yes,9.15,Mphasis
+STU1079,1,Yes,9.48,HCL
+STU1080,0,No,0.0,Not Placed
+STU1081,1,Yes,10.28,Cognizant
+STU1082,1,Yes,9.86,HCL
+STU1083,1,Yes,6.3,HCL
+STU1084,0,No,0.0,Not Placed
+STU1085,0,No,0.0,Not Placed
+STU1086,1,Yes,8.76,Hexaware
+STU1087,0,No,0.0,Not Placed
+STU1088,0,No,0.0,Not Placed
+STU1089,0,No,0.0,Not Placed
+STU1090,1,Yes,9.71,Microsoft
+STU1091,1,Yes,7.38,Capgemini
+STU1092,0,No,0.0,Not Placed
+STU1093,1,Yes,8.12,Wipro
+STU1094,1,Yes,8.94,Cognizant
+STU1095,0,No,0.0,Not Placed
+STU1096,1,Yes,10.15,Zoho
+STU1097,1,Yes,10.79,Google
+STU1098,1,Yes,7.84,Hexaware
+STU1099,1,Yes,8.01,Mphasis
+STU1100,1,Yes,8.4,TCS
+STU1101,1,Yes,9.44,Cognizant
+STU1102,1,Yes,10.31,Microsoft
+STU1103,0,No,0.0,Not Placed
+STU1104,1,Yes,8.56,Amazon
+STU1105,0,No,0.0,Not Placed
+STU1106,1,Yes,9.95,Hexaware
+STU1107,1,Yes,7.39,IBM
+STU1108,1,Yes,11.15,Capgemini
+STU1109,0,No,0.0,Not Placed
+STU1110,1,Yes,7.0,Cognizant
+STU1111,0,No,0.0,Not Placed
+STU1112,0,No,0.0,Not Placed
+STU1113,1,Yes,11.66,Amazon
+STU1114,0,No,0.0,Not Placed
+STU1115,0,No,0.0,Not Placed
+STU1116,1,Yes,8.94,Amazon
+STU1117,0,No,0.0,Not Placed
+STU1118,1,Yes,8.53,Infosys
+STU1119,1,Yes,11.89,Amazon
+STU1120,1,Yes,8.6,Accenture
+STU1121,1,Yes,8.1,Infosys
+STU1122,0,No,0.0,Not Placed
+STU1123,1,Yes,8.45,Amazon
+STU1124,1,Yes,11.72,HCL
+STU1125,1,Yes,10.14,Microsoft
+STU1126,1,Yes,8.46,Amazon
+STU1127,1,Yes,6.52,TCS
+STU1128,1,Yes,8.09,Hexaware
+STU1129,1,Yes,8.66,HCL
+STU1130,0,No,0.0,Not Placed
+STU1131,1,Yes,6.49,Wipro
+STU1132,1,Yes,10.45,Infosys
+STU1133,1,Yes,7.93,Tech Mahindra
+STU1134,0,No,0.0,Not Placed
+STU1135,1,Yes,9.77,Google
+STU1136,1,Yes,8.35,Wipro
+STU1137,1,Yes,9.78,HCL
+STU1138,1,Yes,9.81,IBM
+STU1139,1,Yes,7.21,Infosys
+STU1140,0,No,0.0,Not Placed
+STU1141,1,Yes,10.52,Accenture
+STU1142,0,No,0.0,Not Placed
+STU1143,1,Yes,8.32,Microsoft
+STU1144,0,No,0.0,Not Placed
+STU1145,1,Yes,9.27,IBM
+STU1146,0,No,0.0,Not Placed
+STU1147,1,Yes,6.31,IBM
+STU1148,0,No,0.0,Not Placed
+STU1149,0,No,0.0,Not Placed
+STU1150,0,No,0.0,Not Placed
+STU1151,1,Yes,9.9,Microsoft
+STU1152,1,Yes,10.2,Amazon
+STU1153,0,No,0.0,Not Placed
+STU1154,1,Yes,10.41,Zoho
+STU1155,1,Yes,7.89,Cognizant
+STU1156,1,Yes,10.28,Wipro
+STU1157,1,Yes,7.69,Infosys
+STU1158,1,Yes,6.21,IBM
+STU1159,1,Yes,7.41,Google
+STU1160,1,Yes,7.82,Infosys
+STU1161,1,Yes,10.27,HCL
+STU1162,1,Yes,9.82,Accenture
+STU1163,1,Yes,8.62,Hexaware
+STU1164,1,Yes,7.76,Accenture
+STU1165,1,Yes,6.91,Cognizant
+STU1166,1,Yes,9.86,HCL
+STU1167,1,Yes,10.26,Accenture
+STU1168,1,Yes,8.78,Microsoft
+STU1169,1,Yes,9.63,Cognizant
+STU1170,1,Yes,9.52,Zoho
+STU1171,0,No,0.0,Not Placed
+STU1172,0,No,0.0,Not Placed
+STU1173,1,Yes,9.14,HCL
+STU1174,0,No,0.0,Not Placed
+STU1175,1,Yes,9.75,Amazon
+STU1176,1,Yes,9.67,Amazon
+STU1177,1,Yes,11.46,Zoho
+STU1178,1,Yes,11.55,Amazon
+STU1179,1,Yes,12.34,Zoho
+STU1180,1,Yes,11.28,Wipro
+STU1181,0,No,0.0,Not Placed
+STU1182,0,No,0.0,Not Placed
+STU1183,1,Yes,9.48,Hexaware
+STU1184,1,Yes,10.36,TCS
+STU1185,1,Yes,6.63,Accenture
+STU1186,1,Yes,8.11,Amazon
+STU1187,1,Yes,10.37,HCL
+STU1188,1,Yes,7.2,Mphasis
+STU1189,0,No,0.0,Not Placed
+STU1190,1,Yes,10.62,Capgemini
+STU1191,1,Yes,8.48,Microsoft
+STU1192,0,No,0.0,Not Placed
+STU1193,1,Yes,8.2,Mphasis
+STU1194,1,Yes,10.28,IBM
+STU1195,1,Yes,8.2,Microsoft
+STU1196,1,Yes,8.14,Wipro
+STU1197,1,Yes,8.61,Infosys
+STU1198,0,No,0.0,Not Placed
+STU1199,1,Yes,9.01,Cognizant
+STU1200,0,No,0.0,Not Placed
+STU1201,0,No,0.0,Not Placed
+STU1202,0,No,0.0,Not Placed
+STU1203,1,Yes,9.71,Wipro
+STU1204,1,Yes,10.63,Cognizant
+STU1205,0,No,0.0,Not Placed
+STU1206,1,Yes,7.77,Amazon
+STU1207,1,Yes,8.18,Infosys
+STU1208,1,Yes,10.61,Cognizant
+STU1209,1,Yes,10.02,HCL
+STU1210,1,Yes,9.88,Microsoft
+STU1211,1,Yes,9.42,Hexaware
+STU1212,1,Yes,11.0,Microsoft
+STU1213,0,No,0.0,Not Placed
+STU1214,0,No,0.0,Not Placed
+STU1215,1,Yes,11.98,Infosys
+STU1216,1,Yes,10.13,IBM
+STU1217,1,Yes,8.47,Mphasis
+STU1218,1,Yes,7.81,TCS
+STU1219,1,Yes,10.97,IBM
+STU1220,1,Yes,8.79,TCS
+STU1221,1,Yes,9.01,Mphasis
+STU1222,1,Yes,9.2,Hexaware
+STU1223,0,No,0.0,Not Placed
+STU1224,0,No,0.0,Not Placed
+STU1225,1,Yes,12.36,Tech Mahindra
+STU1226,1,Yes,12.24,Mphasis
+STU1227,1,Yes,9.33,Wipro
+STU1228,1,Yes,10.85,Hexaware
+STU1229,1,Yes,8.68,Wipro
+STU1230,0,No,0.0,Not Placed
+STU1231,1,Yes,10.19,Microsoft
+STU1232,1,Yes,9.44,TCS
+STU1233,1,Yes,7.57,Cognizant
+STU1234,0,No,0.0,Not Placed
+STU1235,0,No,0.0,Not Placed
+STU1236,0,No,0.0,Not Placed
+STU1237,1,Yes,11.07,Capgemini
+STU1238,1,Yes,10.24,Wipro
+STU1239,0,No,0.0,Not Placed
+STU1240,0,No,0.0,Not Placed
+STU1241,1,Yes,10.41,Google
+STU1242,0,No,0.0,Not Placed
+STU1243,0,No,0.0,Not Placed
+STU1244,1,Yes,8.99,TCS
+STU1245,1,Yes,8.2,Capgemini
+STU1246,1,Yes,7.61,TCS
+STU1247,1,Yes,7.3,Wipro
+STU1248,1,Yes,10.65,Microsoft
+STU1249,1,Yes,7.72,Accenture
+STU1250,0,No,0.0,Not Placed
+STU1251,1,Yes,9.43,IBM
+STU1252,1,Yes,11.37,Mphasis
+STU1253,1,Yes,12.67,Tech Mahindra
+STU1254,1,Yes,6.35,IBM
+STU1255,1,Yes,11.58,Microsoft
+STU1256,0,No,0.0,Not Placed
+STU1257,1,Yes,7.85,Zoho
+STU1258,1,Yes,9.87,Accenture
+STU1259,1,Yes,11.64,Amazon
+STU1260,1,Yes,7.61,Capgemini
+STU1261,0,No,0.0,Not Placed
+STU1262,0,No,0.0,Not Placed
+STU1263,0,No,0.0,Not Placed
+STU1264,1,Yes,8.93,Tech Mahindra
+STU1265,0,No,0.0,Not Placed
+STU1266,0,No,0.0,Not Placed
+STU1267,1,Yes,9.81,Zoho
+STU1268,1,Yes,8.59,Amazon
+STU1269,0,No,0.0,Not Placed
+STU1270,1,Yes,11.7,Amazon
+STU1271,1,Yes,6.59,Mphasis
+STU1272,1,Yes,12.29,Google
+STU1273,1,Yes,7.98,HCL
+STU1274,1,Yes,8.07,TCS
+STU1275,0,No,0.0,Not Placed
+STU1276,1,Yes,10.15,Accenture
+STU1277,1,Yes,10.39,Infosys
+STU1278,1,Yes,9.3,Hexaware
+STU1279,0,No,0.0,Not Placed
+STU1280,1,Yes,8.35,TCS
+STU1281,1,Yes,9.15,HCL
+STU1282,1,Yes,13.67,Capgemini
+STU1283,1,Yes,9.43,Capgemini
+STU1284,1,Yes,11.57,Zoho
+STU1285,0,No,0.0,Not Placed
+STU1286,1,Yes,8.04,Capgemini
+STU1287,1,Yes,8.96,Microsoft
+STU1288,1,Yes,12.06,HCL
+STU1289,0,No,0.0,Not Placed
+STU1290,1,Yes,10.88,Wipro
+STU1291,1,Yes,7.68,TCS
+STU1292,1,Yes,7.85,Infosys
+STU1293,1,Yes,7.65,Accenture
+STU1294,0,No,0.0,Not Placed
+STU1295,1,Yes,8.61,Amazon
+STU1296,1,Yes,8.24,Accenture
+STU1297,1,Yes,8.79,Amazon
+STU1298,1,Yes,9.04,Hexaware
+STU1299,1,Yes,8.04,TCS
+STU1300,1,Yes,9.97,TCS
+STU1301,1,Yes,9.97,Mphasis
+STU1302,0,No,0.0,Not Placed
+STU1303,1,Yes,10.6,Infosys
+STU1304,1,Yes,10.27,Tech Mahindra
+STU1305,1,Yes,8.87,Amazon
+STU1306,1,Yes,7.74,Cognizant
+STU1307,1,Yes,10.88,Tech Mahindra
+STU1308,0,No,0.0,Not Placed
+STU1309,0,No,0.0,Not Placed
+STU1310,0,No,0.0,Not Placed
+STU1311,1,Yes,9.1,Google
+STU1312,1,Yes,8.57,Google
+STU1313,1,Yes,9.42,TCS
+STU1314,0,No,0.0,Not Placed
+STU1315,0,No,0.0,Not Placed
+STU1316,0,No,0.0,Not Placed
+STU1317,1,Yes,6.86,Amazon
+STU1318,1,Yes,11.17,Mphasis
+STU1319,1,Yes,9.64,Google
+STU1320,1,Yes,6.71,Accenture
+STU1321,1,Yes,8.89,Amazon
+STU1322,1,Yes,12.49,Zoho
+STU1323,1,Yes,8.53,Amazon
+STU1324,1,Yes,9.5,Zoho
+STU1325,1,Yes,10.5,HCL
+STU1326,1,Yes,10.82,Infosys
+STU1327,0,No,0.0,Not Placed
+STU1328,1,Yes,10.2,Zoho
+STU1329,1,Yes,7.6,Wipro
+STU1330,0,No,0.0,Not Placed
+STU1331,0,No,0.0,Not Placed
+STU1332,1,Yes,10.41,Amazon
+STU1333,1,Yes,8.22,Wipro
+STU1334,1,Yes,11.36,IBM
+STU1335,1,Yes,10.35,Amazon
+STU1336,0,No,0.0,Not Placed
+STU1337,0,No,0.0,Not Placed
+STU1338,1,Yes,9.91,Mphasis
+STU1339,0,No,0.0,Not Placed
+STU1340,0,No,0.0,Not Placed
+STU1341,0,No,0.0,Not Placed
+STU1342,1,Yes,10.43,Cognizant
+STU1343,0,No,0.0,Not Placed
+STU1344,0,No,0.0,Not Placed
+STU1345,1,Yes,10.24,Accenture
+STU1346,1,Yes,7.0,Tech Mahindra
+STU1347,1,Yes,8.41,IBM
+STU1348,0,No,0.0,Not Placed
+STU1349,1,Yes,5.55,Zoho
+STU1350,1,Yes,8.8,Hexaware
+STU1351,1,Yes,10.97,Accenture
+STU1352,1,Yes,9.03,Microsoft
+STU1353,1,Yes,9.33,Hexaware
+STU1354,1,Yes,9.06,Accenture
+STU1355,1,Yes,8.64,Hexaware
+STU1356,1,Yes,5.54,Cognizant
+STU1357,1,Yes,8.75,HCL
+STU1358,0,No,0.0,Not Placed
+STU1359,1,Yes,5.49,Wipro
+STU1360,1,Yes,10.39,TCS
+STU1361,0,No,0.0,Not Placed
+STU1362,1,Yes,9.81,Infosys
+STU1363,1,Yes,11.75,Capgemini
+STU1364,1,Yes,7.9,Capgemini
+STU1365,0,No,0.0,Not Placed
+STU1366,1,Yes,8.07,Zoho
+STU1367,1,Yes,7.6,Hexaware
+STU1368,0,No,0.0,Not Placed
+STU1369,1,Yes,9.3,Mphasis
+STU1370,1,Yes,8.75,Accenture
+STU1371,1,Yes,8.78,Wipro
+STU1372,1,Yes,8.93,Accenture
+STU1373,1,Yes,8.93,Accenture
+STU1374,1,Yes,10.78,Accenture
+STU1375,0,No,0.0,Not Placed
+STU1376,0,No,0.0,Not Placed
+STU1377,1,Yes,8.75,Wipro
+STU1378,0,No,0.0,Not Placed
+STU1379,0,No,0.0,Not Placed
+STU1380,1,Yes,8.08,Google
+STU1381,1,Yes,7.91,Google
+STU1382,1,Yes,9.51,Google
+STU1383,1,Yes,7.44,Hexaware
+STU1384,1,Yes,7.24,Infosys
+STU1385,0,No,0.0,Not Placed
+STU1386,1,Yes,7.87,Cognizant
+STU1387,1,Yes,10.33,Cognizant
+STU1388,1,Yes,11.42,TCS
+STU1389,0,No,0.0,Not Placed
+STU1390,1,Yes,6.0,Capgemini
+STU1391,0,No,0.0,Not Placed
+STU1392,1,Yes,8.29,Capgemini
+STU1393,1,Yes,13.76,Tech Mahindra
+STU1394,1,Yes,11.36,IBM
+STU1395,0,No,0.0,Not Placed
+STU1396,0,No,0.0,Not Placed
+STU1397,1,Yes,8.62,Capgemini
+STU1398,0,No,0.0,Not Placed
+STU1399,1,Yes,9.36,Mphasis
+STU1400,0,No,0.0,Not Placed
+STU1401,1,Yes,9.63,Amazon
+STU1402,1,Yes,9.18,Google
+STU1403,1,Yes,8.51,Mphasis
+STU1404,1,Yes,9.48,Google
+STU1405,0,No,0.0,Not Placed
+STU1406,1,Yes,6.96,Mphasis
+STU1407,1,Yes,11.44,Amazon
+STU1408,1,Yes,8.89,Tech Mahindra
+STU1409,0,No,0.0,Not Placed
+STU1410,1,Yes,10.54,Cognizant
+STU1411,0,No,0.0,Not Placed
+STU1412,0,No,0.0,Not Placed
+STU1413,1,Yes,8.2,Tech Mahindra
+STU1414,1,Yes,13.01,Cognizant
+STU1415,1,Yes,7.97,HCL
+STU1416,1,Yes,9.24,Amazon
+STU1417,1,Yes,7.69,Hexaware
+STU1418,1,Yes,11.3,Microsoft
+STU1419,0,No,0.0,Not Placed
+STU1420,1,Yes,12.97,Zoho
+STU1421,1,Yes,10.75,Amazon
+STU1422,0,No,0.0,Not Placed
+STU1423,1,Yes,8.05,IBM
+STU1424,0,No,0.0,Not Placed
+STU1425,1,Yes,10.76,Amazon
+STU1426,1,Yes,8.66,Wipro
+STU1427,1,Yes,10.27,Capgemini
+STU1428,1,Yes,8.11,Mphasis
+STU1429,0,No,0.0,Not Placed
+STU1430,0,No,0.0,Not Placed
+STU1431,1,Yes,7.32,Zoho
+STU1432,0,No,0.0,Not Placed
+STU1433,1,Yes,8.81,Infosys
+STU1434,1,Yes,10.63,Zoho
+STU1435,1,Yes,7.95,Capgemini
+STU1436,1,Yes,9.71,IBM
+STU1437,1,Yes,7.85,Tech Mahindra
+STU1438,1,Yes,8.55,Wipro
+STU1439,0,No,0.0,Not Placed
+STU1440,1,Yes,6.94,HCL
+STU1441,1,Yes,10.83,Infosys
+STU1442,1,Yes,7.48,Wipro
+STU1443,1,Yes,11.06,Microsoft
+STU1444,1,Yes,7.33,Zoho
+STU1445,1,Yes,8.36,Google
+STU1446,0,No,0.0,Not Placed
+STU1447,1,Yes,9.23,Amazon
+STU1448,1,Yes,8.12,Amazon
+STU1449,0,No,0.0,Not Placed
+STU1450,0,No,0.0,Not Placed
+STU1451,0,No,0.0,Not Placed
+STU1452,0,No,0.0,Not Placed
+STU1453,1,Yes,10.18,Amazon
+STU1454,1,Yes,9.25,Cognizant
+STU1455,1,Yes,7.62,Infosys
+STU1456,0,No,0.0,Not Placed
+STU1457,1,Yes,9.17,Google
+STU1458,1,Yes,7.44,Capgemini
+STU1459,0,No,0.0,Not Placed
+STU1460,0,No,0.0,Not Placed
+STU1461,1,Yes,10.29,Zoho
+STU1462,1,Yes,6.62,Google
+STU1463,0,No,0.0,Not Placed
+STU1464,1,Yes,6.07,Amazon
+STU1465,1,Yes,11.87,Wipro
+STU1466,0,No,0.0,Not Placed
+STU1467,1,Yes,7.13,Capgemini
+STU1468,0,No,0.0,Not Placed
+STU1469,1,Yes,10.69,Infosys
+STU1470,0,No,0.0,Not Placed
+STU1471,1,Yes,6.91,IBM
+STU1472,0,No,0.0,Not Placed
+STU1473,1,Yes,11.72,Tech Mahindra
+STU1474,0,No,0.0,Not Placed
+STU1475,1,Yes,9.66,IBM
+STU1476,1,Yes,9.34,Hexaware
+STU1477,0,No,0.0,Not Placed
+STU1478,1,Yes,12.47,Mphasis
+STU1479,1,Yes,7.76,Accenture
+STU1480,0,No,0.0,Not Placed
+STU1481,1,Yes,7.48,TCS
+STU1482,1,Yes,10.03,Google
+STU1483,1,Yes,10.23,HCL
+STU1484,1,Yes,8.9,HCL
+STU1485,1,Yes,11.01,Wipro
+STU1486,1,Yes,11.23,Wipro
+STU1487,0,No,0.0,Not Placed
+STU1488,0,No,0.0,Not Placed
+STU1489,1,Yes,9.97,Wipro
+STU1490,1,Yes,7.08,Tech Mahindra
+STU1491,0,No,0.0,Not Placed
+STU1492,1,Yes,9.12,Microsoft
+STU1493,1,Yes,9.64,Infosys
+STU1494,1,Yes,13.47,Amazon
+STU1495,1,Yes,10.14,Zoho
+STU1496,0,No,0.0,Not Placed
+STU1497,0,No,0.0,Not Placed
+STU1498,1,Yes,7.77,Wipro
+STU1499,1,Yes,9.18,Amazon

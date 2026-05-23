@@ -1,0 +1,11 @@
+Student_ID,Branch,Gender,CGPA,Aptitude_Score,Communication,Python,SQL,Machine_Learning,Internship,Projects,Salary_LPA,Company
+STU1393,IT,Female,9.15,94,Poor,Yes,Yes,Yes,Yes,0,13.76,Tech Mahindra
+STU1282,CSE,Female,8.93,85,Good,Yes,No,Yes,Yes,2,13.67,Capgemini
+STU1494,EEE,Male,8.87,98,Excellent,Yes,Yes,Yes,Yes,5,13.47,Amazon
+STU1414,CSE,Female,7.8,94,Poor,Yes,Yes,Yes,Yes,0,13.01,Cognizant
+STU1420,IT,Female,9.35,93,Good,Yes,No,Yes,Yes,4,12.97,Zoho
+STU1066,CSE,Female,7.44,88,Good,Yes,Yes,Yes,Yes,4,12.71,Tech Mahindra
+STU1253,IT,Male,8.43,86,Good,Yes,No,Yes,Yes,5,12.67,Tech Mahindra
+STU1322,CIVIL,Female,6.76,98,Poor,Yes,No,Yes,Yes,4,12.49,Zoho
+STU1478,CSE,Female,10.0,77,Good,Yes,Yes,No,Yes,2,12.47,Mphasis
+STU1225,EEE,Male,8.48,70,Good,Yes,Yes,Yes,Yes,3,12.36,Tech Mahindra
